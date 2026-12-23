@@ -1,0 +1,7 @@
+{
+  "name": "Music Online",
+  "description": "Sua biblioteca de músicas MP3, álbuns e links favoritos em um só lugar.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
